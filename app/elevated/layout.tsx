@@ -18,8 +18,6 @@ export const metadata: Metadata = {
   title: "ElevatED by Nativa",
   description:
     "Evidence-led education in emerging medicines for Australian healthcare professionals.",
-  // TODO: remove once the real course catalogue replaces the sample data
-  robots: { index: false, follow: false },
 }
 
 export default function ElevatedLayout({
