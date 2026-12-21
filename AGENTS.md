@@ -20,7 +20,7 @@ Next.js 14 App Router, React 18, TypeScript (strict), Tailwind 3, shadcn/ui (new
 
 ## Deployment
 
-Production is **https://www.nativaconsulting.com.au/**, hosted on **Vercel**. Vercel's Git integration builds and deploys automatically on every push to `main`, so pushing to `main` is shipping to the live site. Use a branch (Vercel gives it a preview URL) for anything that shouldn't go live yet. It runs as a full Next.js server, so image optimisation (`/_next/image`) and server features are available.
+Production is **https://www.nativa.com.au/**, hosted on **Vercel**. The old domain, `nativaconsulting.com.au` (and `www.`), is kept on the same Vercel project and permanently redirects to the new one; don't let it lapse. Vercel's Git integration builds and deploys automatically on every push to `main`, so pushing to `main` is shipping to the live site. Use a branch (Vercel gives it a preview URL) for anything that shouldn't go live yet. It runs as a full Next.js server, so image optimisation (`/_next/image`) and server features are available.
 
 There is also a leftover GitHub Pages workflow (`.github/workflows/nextjs.yml`) that publishes a static export to `https://doylem.github.io/nativa-site/` on every push to `main`. `actions/configure-pages` injects `output: "export"` and `basePath: "/nativa-site"` at CI build time (they're commented out in `next.config.mjs`). That copy has broken images and icons, because `next/image` string `src` values and metadata icon URLs don't get the basePath. Treat it as a secondary mirror, not production; it can probably be removed (ask first).
 
